@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مكاني — شركة العقارات والتطوير العمراني</title>
+    <meta name="description" content="شركة مكاني العقارية لاستكشاف أفخم الفلل والشقق والمشاريع السكنية والتجارية في كبرى المدن." />
+    <meta property="og:title" content="مكاني — شركة العقارات والتطوير العمراني" />
+    <meta property="og:description" content="شركة مكاني العقارية لاستكشاف أفخم الفلل والشقق والمشاريع السكنية والتجارية." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="home">
+    <div id="site-header"></div>
+
+    <main>
+      <section class="hero" aria-label="البحث عن العقارات">
+        <img
+          src="images/hero-residence.jpg"
+          alt="فيلا سكنية فاخرة من تطوير شركة مكاني"
+          class="hero-bg"
+          onerror="imgFallback(this)"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container hero-content">
+          <span class="hero-kicker">تطوير واستشارات عقارية في مصر منذ 2012</span>
+          <h1 class="hero-title">مساحات عمرانية صُممت لتمنحك الاستقرار والقيمة المستدامة</h1>
+          <p class="hero-subtitle">
+            نختار في مكاني المواقع الحيوية والتصاميم الهندسية المدروسة لنقدم وحدات سكنية وتجارية جاهزة للسكن والاستثمار في القاهرة الجديدة والشيخ زايد والعاصمة الإدارية والإسكندرية والساحل الشمالي.
+          </p>
+
+          <form class="hero-search-form" id="hero-search-form">
+            <div class="search-field">
+              <label for="hero-city">المدينة</label>
+              <select id="hero-city" name="city">
+                <option value="">جميع المدن</option>
+              </select>
+            </div>
+            <div class="search-field">
+              <label for="hero-type">نوع العقار</label>
+              <select id="hero-type" name="type">
+                <option value="">جميع الأنواع</option>
+              </select>
+            </div>
+            <div class="search-field">
+              <label for="hero-purpose">الغرض</label>
+              <select id="hero-purpose" name="purpose">
+                <option value="">بيع وإيجار</option>
+                <option value="بيع">للبيع</option>
+                <option value="إيجار">للإيجار</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-gold">ابحث الآن</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">أحدث العروض العقارية</span>
+              <h2 class="section-title">وحدات مختارة بعناية</h2>
+              <p class="section-desc">تصفح أحدث العقارات المضافة والمحدثة مباشرة من محفظة مكاني العقارية.</p>
+            </div>
+            <a href="properties.html" class="btn btn-outline">عرض جميع العقارات</a>
+          </div>
+
+          <div class="properties-grid" id="latest-properties-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-surface">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">منهجية العمل في مكاني</span>
+              <h2 class="section-title">لماذا يثق بنا الملاك والمستثمرون</h2>
+            </div>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-item reveal">
+              <span class="feature-index">01. التدقيق الهندسي والقانوني</span>
+              <h3>فحص شامل قبل العرض</h3>
+              <p>يخضع كل عقار لمراجعة الصكوك والمخططات الإنشائية وضمانات البناء قبل إتاحته للعملاء.</p>
+            </article>
+            <article class="feature-item reveal">
+              <span class="feature-index">02. تسعير مبني على بيانات السوق</span>
+              <h3>تقييم واقعي وعادل</h3>
+              <p>نعتمد على صفقات الأحياء الفعلية ومتوسط أسعار المتر لتقديم تسعير واضح بعيد عن المبالغة.</p>
+            </article>
+            <article class="feature-item reveal">
+              <span class="feature-index">03. مرافقة حتى الإفراغ</span>
+              <h3>إجراءات موثقة وسريعة</h3>
+              <p>يتولى فريقنا تنسيق المعاينات الميدانية وإعداد العقود والتنسيق مع الجهات التمويلية حتى استلام المفتاح.</p>
+            </article>
+            <article class="feature-item reveal">
+              <span class="feature-index">04. مشاريع بمعايير استدامة</h3>
+              <h3>كفاءة طاقة وعزل حراري</h3>
+              <p>نوظف مواد بناء عالية الجودة وأنظمة عزل صوتي وحراري تخفض تكاليف التشغيل على المدى الطويل.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-navy" aria-label="إحصائيات مكاني">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">أرقامنا على أرض الواقع</span>
+              <h2 class="section-title">مسيرة ممتدة من الإنجاز العقاري</h2>
+            </div>
+          </div>
+
+          <div class="stats-grid tabular-nums">
+            <div class="stat-box reveal">
+              <div class="stat-number" data-counter="14" data-suffix="+">0</div>
+              <div class="stat-label">عامًا من الخبرة في التطوير والوساطة</div>
+            </div>
+            <div class="stat-box reveal">
+              <div class="stat-number" data-counter="450" data-suffix="+">0</div>
+              <div class="stat-label">وحدة سكنية وتجارية تم تسليمها</div>
+            </div>
+            <div class="stat-box reveal">
+              <div class="stat-number" data-counter="98" data-suffix="%">0</div>
+              <div class="stat-label">نسبة رضا العملاء بعد عام من السكن</div>
+            </div>
+            <div class="stat-box reveal">
+              <div class="stat-number" data-counter="12" data-suffix=" مشروعًا">0</div>
+              <div class="stat-label">مجمعًا وبرجًا في 5 مدن رئيسية</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">تجارب حقيقية</span>
+              <h2 class="section-title">آراء عملائنا</h2>
+            </div>
+          </div>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card reveal">
+              <p class="testimonial-quote">
+                "بحثنا لأشهر عن فيلا مكتملة المواصفات في التجمع الخامس، واختصر فريق مكاني علينا الجهد بعرض ثلاث خيارات مطابقة تمامًا لميزانيتنا وإنهاء إجراءات التعاقد والتسجيل خلال أسبوعين."
+              </p>
+              <div class="testimonial-author">
+                <strong>شريف عبدالرحمن المنصور</strong>
+                <span>مالك فيلا سكنية — القاهرة الجديدة</span>
+              </div>
+            </article>
+            <article class="testimonial-card reveal">
+              <p class="testimonial-quote">
+                "الوضوح في التفاصيل الهندسية وجودة التشطيبات في كمبوند واحة النخيل جعل قرارنا سهلًا. استلمنا الوحدة في الموعد المحدد دون أي تأخير."
+              </p>
+              <div class="testimonial-author">
+                <strong>نرمين فؤاد الشناوي</strong>
+                <span>مستثمرة عقارية — الشيخ زايد</span>
+              </div>
+            </article>
+            <article class="testimonial-card reveal">
+              <p class="testimonial-quote">
+                "ساعدنا مستشارو مكاني على اختيار المقر الإداري المناسب لشركتنا في العاصمة الإدارية الجديدة مع التفاوض على شروط تعاقد مرنة وواضحة."
+              </p>
+              <div class="testimonial-author">
+                <strong>كريم طارق الشرقاوي</strong>
+                <span>المدير التنفيذي لشركة أفق للاستشارات — القاهرة</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-navy">
+        <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:28px; flex-wrap:wrap;">
+          <div style="max-width:640px;">
+            <span class="section-kicker">استشارة عقارية مجانية</span>
+            <h2 class="section-title" style="margin-bottom:12px;">هل تبحث عن منزل العمر أو فرصة استثمارية مدروسة؟</h2>
+            <p style="color:var(--text-on-dark-muted);">
+              تواصل مع فريق مكاني لترتيب جولة معاينة خاصة أو للحصول على ترشيحات عقارية تناسب متطلباتك وميزانيتك.
+            </p>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-gold">تواصل معنا الآن</a>
+            <a href="properties.html" class="btn btn-outline-light">تصفح العقارات</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script defer src="js/storage.js"></script>
+    <script defer src="js/layout.js"></script>
+    <script defer src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة التحكم | مكاني</title>
+    <meta name="description" content="إدارة العقارات، إضافة وتعديل وحذف العروض، متابعة رسائل التواصل، والنسخ الاحتياطي بصيغة JSON." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="dashboard">
+    <div id="site-header"></div>
+
+    <main>
+      <section class="page-banner" style="padding-block:40px;">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="index.html">الرئيسية</a>
+            <span>/</span>
+            <span>لوحة التحكم</span>
+          </div>
+          <h1>لوحة إدارة العقارات والمحتوى</h1>
+          <p>أي عقار تتم إضافته أو تعديله هنا يُحفظ محليًا ويظهر فورًا في صفحات الموقع.</p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-block:48px;">
+        <div class="container">
+          <div class="kpi-grid tabular-nums">
+            <div class="kpi-card">
+              <span>إجمالي العقارات</span>
+              <strong id="kpi-total-props">0</strong>
+            </div>
+            <div class="kpi-card">
+              <span>عقارات للبيع</span>
+              <strong id="kpi-sale-props">0</strong>
+            </div>
+            <div class="kpi-card">
+              <span>عقارات للإيجار</span>
+              <strong id="kpi-rent-props">0</strong>
+            </div>
+            <div class="kpi-card">
+              <span>رسائل التواصل</span>
+              <strong id="kpi-messages">0</strong>
+            </div>
+          </div>
+
+          <div id="dashboard-notice"></div>
+
+          <div class="dashboard-tabs" role="tablist" aria-label="أقسام لوحة التحكم">
+            <button type="button" class="tab-btn active" data-tab="form">إضافة / تعديل عقار</button>
+            <button type="button" class="tab-btn" data-tab="list">جدول العقارات</button>
+            <button type="button" class="tab-btn" data-tab="messages">رسائل التواصل</button>
+            <button type="button" class="tab-btn" data-tab="backup">النسخ الاحتياطي (JSON)</button>
+          </div>
+
+          <div class="tab-panel card-panel" data-panel="form" style="display:block;">
+            <h2 id="form-heading" style="margin-bottom:20px;">إضافة عقار جديد</h2>
+
+            <form id="property-form" style="display:flex; flex-direction:column; gap:18px;">
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="prop-title">عنوان العقار *</label>
+                  <input id="prop-title" type="text" class="form-control" placeholder="مثال: فيلا حديثة بالتجمع الخامس" required />
+                </div>
+                <div class="form-group">
+                  <label for="prop-type">نوع العقار *</label>
+                  <select id="prop-type" class="form-control">
+                    <option value="فيلا">فيلا</option>
+                    <option value="شقة">شقة</option>
+                    <option value="بنتهاوس">بنتهاوس</option>
+                    <option value="دوبلكس">دوبلكس</option>
+                    <option value="تاون هاوس">تاون هاوس</option>
+                    <option value="تجاري">تجاري</option>
+                    <option value="أرض">أرض</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-grid-3">
+                <div class="form-group">
+                  <label for="prop-purpose">نوع العرض *</label>
+                  <select id="prop-purpose" class="form-control">
+                    <option value="بيع">بيع</option>
+                    <option value="إيجار">إيجار</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="prop-price">السعر (ج.م) *</label>
+                  <input id="prop-price" type="number" min="1" class="form-control" placeholder="18500000" required />
+                </div>
+                <div class="form-group">
+                  <label for="prop-area">المساحة (م²) *</label>
+                  <input id="prop-area" type="number" min="1" class="form-control" placeholder="380" required />
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="prop-city">المدينة / المنطقة *</label>
+                  <input id="prop-city" type="text" class="form-control" placeholder="القاهرة الجديدة" required />
+                </div>
+                <div class="form-group">
+                  <label for="prop-district">الحي *</label>
+                  <input id="prop-district" type="text" class="form-control" placeholder="التجمع الخامس" required />
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="prop-rooms">عدد الغرف</label>
+                  <input id="prop-rooms" type="number" min="0" value="4" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label for="prop-bathrooms">عدد الحمامات</label>
+                  <input id="prop-bathrooms" type="number" min="0" value="4" class="form-control" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="prop-description">الوصف التفصيلي</label>
+                <textarea id="prop-description" class="form-control" placeholder="اكتب وصفًا واضحًا لمزايا العقار وموقعه وتشطيباته..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="prop-features">المميزات (افصل بينها بفاصلة)</label>
+                <input id="prop-features" type="text" class="form-control" placeholder="مسبح خاص، مصعد، موقف سيارات، تكييف مركزي" />
+              </div>
+
+              <div class="form-group">
+                <label for="prop-images-input">صور العقار (تُصغّر وتُضغط تلقائيًا قبل الحفظ)</label>
+                <input id="prop-images-input" type="file" accept="image/*" multiple class="form-control" style="padding:8px;" />
+                <span id="upload-status" style="font-size:0.84rem; color:var(--text-muted);"></span>
+                <div class="image-upload-preview" id="image-preview-list"></div>
+              </div>
+
+              <div style="display:flex; gap:12px; flex-wrap:wrap;">
+                <button type="submit" id="submit-prop-btn" class="btn btn-primary">حفظ ونشر العقار</button>
+                <button type="button" id="cancel-edit-btn" class="btn btn-outline" style="display:none;">إلغاء التعديل</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="tab-panel" data-panel="list" style="display:none;">
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>العنوان والحي</th>
+                    <th>النوع</th>
+                    <th>العرض</th>
+                    <th>المدينة</th>
+                    <th>السعر</th>
+                    <th>إجراءات</th>
+                  </tr>
+                </thead>
+                <tbody id="properties-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-panel="messages" style="display:none;">
+            <div id="messages-list-container"></div>
+          </div>
+
+          <div class="tab-panel card-panel" data-panel="backup" style="display:none;">
+            <h2 style="margin-bottom:10px;">تصدير واستيراد البيانات (JSON)</h2>
+            <p id="storage-usage-text" style="color:var(--text-secondary); margin-bottom:24px;"></p>
+
+            <div style="display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
+              <button type="button" id="export-json-btn" class="btn btn-primary">تصدير نسخة احتياطية (JSON)</button>
+
+              <label for="import-json-input" class="btn btn-outline" style="cursor:pointer;">
+                استيراد ملف JSON
+                <input id="import-json-input" type="file" accept="application/json,.json" style="display:none;" />
+              </label>
+
+              <button type="button" id="reset-demo-btn" class="btn btn-danger">استعادة البيانات التجريبية</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-overlay" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+      <div class="modal-box">
+        <h3 id="confirm-modal-title" style="margin-bottom:10px;">تأكيد الإجراء</h3>
+        <p id="confirm-modal-desc" style="color:var(--text-secondary);"></p>
+        <div class="modal-actions">
+          <button type="button" id="confirm-modal-cancel" class="btn btn-outline btn-sm">إلغاء</button>
+          <button type="button" id="confirm-modal-proceed" class="btn btn-danger btn-sm">تأكيد</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="site-footer"></div>
+
+    <script defer src="js/storage.js"></script>
+    <script defer src="js/layout.js"></script>
+    <script defer src="js/dashboard.js"></script>
+  </body>
+</html>

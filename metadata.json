@@ -1,0 +1,6 @@
+{
+  "name": "مكاني — شركة العقارات والتطوير العمراني",
+  "description": "موقع شركة مكاني العقارية لاستعراض العقارات والمشاريع السكنية والتجارية وإدارة العروض محليًا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

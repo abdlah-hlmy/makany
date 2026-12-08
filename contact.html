@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تواصل معنا | مكاني</title>
+    <meta name="description" content="تواصل مع فريق شركة مكاني العقارية لحجز موعد معاينة أو طلب استشارة عقارية." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="contact">
+    <div id="site-header"></div>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="index.html">الرئيسية</a>
+            <span>/</span>
+            <span>تواصل معنا</span>
+          </div>
+          <h1>يسعدنا تواصلك مع مستشاري مكاني</h1>
+          <p>أرسل استفسارك أو طلب المعاينة وسيتم حفظه فورًا والرد عليك في أقرب وقت ممكن.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-layout">
+          <div class="card-panel">
+            <h2 style="margin-bottom:8px;">أرسل رسالة</h2>
+            <p style="color:var(--text-secondary); margin-bottom:24px;">تُحفظ الرسائل محليًا ويمكن استعراضها مباشرة من لوحة التحكم.</p>
+
+            <div id="contact-feedback"></div>
+
+            <form id="contact-form" novalidate style="display:flex; flex-direction:column; gap:16px;">
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="contact-name">الاسم الكامل *</label>
+                  <input id="contact-name" type="text" class="form-control" placeholder="أدخل اسمك الكامل" required />
+                  <span class="field-error" id="err-name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-phone">رقم الموبايل *</label>
+                  <input id="contact-phone" type="tel" dir="ltr" style="text-align:right;" class="form-control" placeholder="010XXXXXXXX" required />
+                  <span class="field-error" id="err-phone"></span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="contact-email">البريد الإلكتروني *</label>
+                  <input id="contact-email" type="email" dir="ltr" style="text-align:right;" class="form-control" placeholder="name@example.com" required />
+                  <span class="field-error" id="err-email"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-subject">الموضوع *</label>
+                  <input id="contact-subject" type="text" class="form-control" placeholder="طلب معاينة / استشارة استثمارية" required />
+                  <span class="field-error" id="err-subject"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">تفاصيل الرسالة *</label>
+                <textarea id="contact-message" class="form-control" placeholder="اكتب تفاصيل العقار أو الاستفسار المطلوب..." required></textarea>
+                <span class="field-error" id="err-message"></span>
+              </div>
+
+              <div>
+                <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="card-panel" style="background-color:var(--bg-surface);">
+            <h2 style="margin-bottom:18px;">بيانات التواصل المباشر</h2>
+            <div style="display:flex; flex-direction:column; gap:18px;">
+              <div>
+                <strong style="display:block; color:var(--navy-900); margin-bottom:4px;">المقر الرئيسي</strong>
+                <p style="color:var(--text-secondary);">القاهرة الجديدة، التجمع الخامس، شارع التسعين الشمالي، مبنى مكاني الدور الرابع</p>
+              </div>
+              <div>
+                <strong style="display:block; color:var(--navy-900); margin-bottom:4px;">الهاتف الموحد</strong>
+                <p class="tabular-nums" dir="ltr" style="text-align:right; color:var(--text-secondary);">+20 2 2750 8400</p>
+              </div>
+              <div>
+                <strong style="display:block; color:var(--navy-900); margin-bottom:4px;">واتساب المبيعات</strong>
+                <p class="tabular-nums" dir="ltr" style="text-align:right; color:var(--text-secondary);">+20 100 000 0000</p>
+              </div>
+              <div>
+                <strong style="display:block; color:var(--navy-900); margin-bottom:4px;">البريد الإلكتروني</strong>
+                <p style="color:var(--text-secondary);">info@makani-egypt.com</p>
+              </div>
+              <div>
+                <strong style="display:block; color:var(--navy-900); margin-bottom:4px;">ساعات العمل</strong>
+                <p style="color:var(--text-secondary);">من الأحد إلى الخميس: 10:00 صباحًا – 7:00 مساءً</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script defer src="js/storage.js"></script>
+    <script defer src="js/layout.js"></script>
+    <script defer src="js/contact.js"></script>
+  </body>
+</html>

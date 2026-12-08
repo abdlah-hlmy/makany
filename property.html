@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تفاصيل العقار | مكاني</title>
+    <meta name="description" content="استعرض تفاصيل العقار ومعرض الصور والمميزات والمساحة والتواصل المباشر مع مستشاري مكاني." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="properties">
+    <div id="site-header"></div>
+
+    <main>
+      <section class="page-banner" style="padding-block:34px;">
+        <div class="container">
+          <div class="breadcrumb" style="margin-bottom:0;">
+            <a href="index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="properties.html">العقارات</a>
+            <span>/</span>
+            <span id="breadcrumb-title">تفاصيل العقار</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-block:52px;">
+        <div class="container" id="property-detail-container"></div>
+      </section>
+
+      <section class="section section-surface" id="similar-properties-section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">خيارات مقترحة</span>
+              <h2 class="section-title">عقارات مشابهة قد تهمك</h2>
+            </div>
+            <a href="properties.html" class="btn btn-outline">تصفح المزيد</a>
+          </div>
+          <div class="properties-grid" id="similar-properties-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script defer src="js/storage.js"></script>
+    <script defer src="js/layout.js"></script>
+    <script defer src="js/property-detail.js"></script>
+  </body>
+</html>
